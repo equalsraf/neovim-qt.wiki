@@ -1,4 +1,8 @@
 
+### Binary Builds
+
+Binary builds for Windows are available for the [staging tag](https://github.com/equalsraf/neovim-qt/releases), these are build automatically by Appveyor.
+
 ### Continuous Integration
 
 Semaphore CI builds for Linux [![Build Status](https://semaphoreci.com/api/v1/projects/1ca75720-56a2-4573-883b-f90fd6241327/414035/badge.svg)](https://semaphoreci.com/equalsraf/neovim-qt)
