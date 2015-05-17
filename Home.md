@@ -9,4 +9,4 @@ Semaphore CI builds for Linux and MinGW [![Build Status](https://semaphoreci.com
 
 Appveyor builds for Windows [![Build status](https://ci.appveyor.com/api/projects/status/c252f54mfjcuud8x/branch/master?svg=true)](https://ci.appveyor.com/project/equalsraf/neovim-qt/branch/master)
 
-Coveralls [![Coverage Status](https://coveralls.io/repos/equalsraf/neovim-qt/badge.svg?branch=tb-refactor)](https://coveralls.io/r/equalsraf/neovim-qt?branch=tb-refactor) generates coverage reports for the unit tests, for now these are only working for Linux (Semaphore).
+Coveralls [![Coverage Status](https://coveralls.io/repos/equalsraf/neovim-qt/badge.svg?branch=tb-refactor)](https://coveralls.io/r/equalsraf/neovim-qt) generates coverage reports for the unit tests, for now these are only working for Linux (Semaphore).
