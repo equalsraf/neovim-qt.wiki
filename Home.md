@@ -1,7 +1,7 @@
 
 ### Binary Builds
 
-Binary builds for Windows are available for the [staging tag](https://github.com/equalsraf/neovim-qt/releases), these are build automatically by Appveyor.
+Binary builds for Windows are available for the [staging tag](https://github.com/equalsraf/neovim-qt/releases), these are built automatically by Appveyor.
 
 ### Continuous Integration
 
