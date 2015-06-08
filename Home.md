@@ -17,10 +17,13 @@ gmake
 
 In Windows you need to call the proper build tool instead of make (e.g. mingw32-make, nmake or vcbuild) you can also use the following
 
-$ mkdir build
-$ cd build
-$ cmake ..
-$ cmake --build .
+```
+mkdir build
+cd build
+cmake ..
+cmake --build .
+```
+
 
 ## Binary Builds
 
