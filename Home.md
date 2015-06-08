@@ -31,7 +31,7 @@ For now we automatically generate binary builds from the staging tag.
 
 | System      | Dependencies |
 |-------------|------------------------------------------------------------|
-| Windows/Zip | Generated automatically by Appveyor, see the releases page |
+| Windows/Zip | Generated automatically by Appveyor, see the [releases page](/equalsraf/neovim-qt/releases) |
 | OpenSUSE    | OBS [packages](http://software.opensuse.org/package/neovim-qt-staging?search_term=neovim-qt) |
 
 ## Continuous Integration
