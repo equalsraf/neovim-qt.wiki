@@ -6,7 +6,7 @@ To build you need Qt5, [Neovim](https://github.com/neovim/neovim/wiki/Installing
 |--------|------------------------------------------|
 | Ubuntu | *sudo apt-get install qtbase5-dev cmake* |
 
-This should work in most Unix systems
+The following should work in most Unix systems
 
 ```
 mkdir build
@@ -31,7 +31,8 @@ For now we automatically generate binary builds from the staging tag.
 
 | System      | Dependencies |
 |-------------|------------------------------------------------------------|
-| Windows/Zip | Generated automatically by Appveyor, see the [releases page](/equalsraf/neovim-qt/releases) |
+| Windows/Zip | Generated automatically by Appveyor, download from the [releases page](/equalsraf/neovim-qt/releases) |
+| Windows/Chocolatey | choco install -pre neovim-qt -source https://www.myget.org/F/equalsraf/ |
 | OpenSUSE    | OBS [packages](http://software.opensuse.org/package/neovim-qt-staging?search_term=neovim-qt) |
 
 ## Continuous Integration
