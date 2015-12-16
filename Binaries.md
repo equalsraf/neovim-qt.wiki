@@ -4,6 +4,8 @@ For now we automatically generate binary builds from the staging tag.
 
 Generated automatically by Appveyor, download from the [releases page](/equalsraf/neovim-qt/releases)
 
+For it to work properly see [the windows installation guide of neovim](/neovim/neovim/wiki/Installing-Neovim#windows)
+
 ## Windows/Chocolatey
 
 Keep in mind these are pre-release packages (you need to pass the `-pre` flag).
