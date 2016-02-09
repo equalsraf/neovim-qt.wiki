@@ -1,4 +1,3 @@
-For now we automatically generate binary builds from the staging tag.
 
 ## Windows
 
