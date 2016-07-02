@@ -21,3 +21,9 @@ To connect to a running Neovim instance via TCP, or using a local socket (also w
 
     nvim-qt --server 127.0.0.1:7777
     nvim-qt --server /tmp/nvimhPPvuYo/0
+
+### Calling `nvim-qt <filename>` does not open the file
+
+Check `nvim-qt --help`, nvim-qt accepts command line arguments in the form `nvim-qt [options...] -- [neovim-args]`. Everything before `--` is treated as a nvim-qt option and everything after `--` is passed directly to Neovim. So if you want to open a file call `nvim-qt -- filename`.
+
+NOTE: This does not work when using `--server` because all arguments after `--` are ignored.
