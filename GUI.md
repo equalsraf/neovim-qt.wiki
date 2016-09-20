@@ -21,6 +21,12 @@ If you are running a remote Neovim instance in a different machine then its natu
 
     Plug 'equalsraf/neovim-gui-shim'
 
+### GuiFont fails with ... is not a fixed pitch font
+
+This means the metrics reported by the font are not right for a monospaced font. Neovim call only work with monospaced fonts.
+
+If you are sure this is a mistake, or really want to force load the font, you can use **GuiFont!** instead. But loading a non-monospaced font can cause clipping issues.
+
 ### How do I connect to a running Neovim instance?
 
 To connect to a running Neovim instance via TCP, or using a local socket (also works for named pipes in Windows)
