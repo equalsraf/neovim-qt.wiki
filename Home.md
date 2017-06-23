@@ -48,6 +48,12 @@ In Windows where log messages are not available in the console output, in UNIX s
 
 You can set the NVIM_QT_LOG environment variable to write a log file. Debug messages are only available in debug builds.
 
+### Passing command line arguments to neovim.exe
+
+You can pass arguments to the nvim process after the `--` separator. Example:
+
+    nvim-qt -- -V9log.txt
+
 
 ### Neovim fatal error "API methods mismatch: Cannot connect to this instance of Neovim, its version is likely too old, or the API has changed"
 
