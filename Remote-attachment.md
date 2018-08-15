@@ -62,4 +62,12 @@ But because ssh is called through nvim-qt there is no place to insert your passw
 
 - [ ] it should be possible to combine this with the previous examples (e.g. remote socat, netcat), but `nvim-qt --spawn socat -- ...` is not working
 
+### Automatic spawn new nvim server without ssh access
 
+Run socat daemon on the host  
+
+```
+socat tcp-listen:$port,reuseaddr,fork "exec:'nvim --embed --headless',stderr,sigint"
+```
+
+Than connect using `nvim --server $addr:$port`
