@@ -70,4 +70,4 @@ Run socat daemon on the host
 socat tcp-listen:$port,reuseaddr,fork "exec:'nvim --embed --headless',stderr,sigint"
 ```
 
-Than connect using `nvim-qt --server $addr:$port`
+Then connect using `nvim-qt --server $addr:$port`
