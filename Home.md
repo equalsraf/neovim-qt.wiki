@@ -35,6 +35,15 @@ This means the metrics reported by the font are not right for a monospaced font.
 
 If you are sure this is a mistake, or really want to force load the font, you can use **GuiFont!** instead. But loading a non-monospaced font can cause clipping issues.
 
+
+### Clipboard doesn't work
+
+Try the new `GuiClipboard()` feature:
+
+    :call GuiClipboard()
+
+See https://github.com/equalsraf/neovim-qt/issues/298#issuecomment-445456882 for discussion.
+
 ### How do I connect to a running Neovim instance?
 
 To connect to a running Neovim instance via TCP, or using a local socket (also works for named pipes in Windows)
