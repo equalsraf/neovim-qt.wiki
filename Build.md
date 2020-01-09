@@ -1,5 +1,3 @@
-# Build
-
 The following paragraphs describe step by step how to build `neovim-qt`.
 
 ## Ubuntu 18.04
