@@ -123,3 +123,40 @@ If the build was successful, you can start `neovim-qt`.
 
     > set NVIM_QT_RUNTIME_PATH=..\src\gui\runtime
     > .\bin\nvim-qt
+
+## MacOS
+
+You must be logged in with an Apple ID, and on a recent version of MacOS supporting Xcode.
+
+Open the `App Store`. Search for "Xcode", and install the latest version of. You may be prompted for log-in credentials.
+
+You will need to install the `brew` package manager. Brew will also trigger the install of "Xcode Command Line Tools". See the [Brew Website](https://brew.sh) for more information.
+
+Run the following command:
+
+    $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+
+You will need to download the `neovim-qt` source code via Git:
+
+    $ git clone https://github.com/equalsraf/neovim-qt.git
+    $ cd neovim-qt
+
+Alternatively, you can download a zip file:
+
+    $ brew install wget
+    $ wget -c https://github.com/equalsraf/neovim-qt/archive/master.zip
+    $ unzip master.zip
+    $ cd neovim-qt-master
+
+Navigate to the `neovim-qt` source code directory and install the necessary dependencies:
+
+    $ brew install neovim qt cmake
+    $ mkdir build
+    $ cd build
+    $ cmake -DCMAKE_BUILD_TYPE=Release ..
+    $ cmake --build .
+
+If the build was successful, you can start `neovim-qt`.
+
+    $ set NVIM_QT_RUNTIME_PATH=../src/gui/runtime bin/nvim-qt.app/Contents/MacOS/nvim-qt
