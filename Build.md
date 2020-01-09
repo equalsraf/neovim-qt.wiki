@@ -17,7 +17,7 @@ or download the zip file.
     $ unzip master.zip
     $ cd neovim-qt-master
 
-Navigate to the `neovim-qt` source code directory and install the necessary dependencies (Qt, `cmake, compiler and `neovim`).
+Navigate to the `neovim-qt` source code directory and install the necessary dependencies (`Qt`, `cmake`, `compiler` and `neovim`).
 
     $ sudo apt install -y cmake build-essential qt5-qmake qt5-qmake-bin qtbase5-dev \
         qtbase5-dev-tools qtchooser libqt5concurrent5 libqt5core5a libqt5dbus5 \
