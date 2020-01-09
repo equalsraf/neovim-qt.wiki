@@ -33,7 +33,7 @@ If the build was successfull, you can start `neovim-qt`.
 
 ## Windows 10 and MinGW
 
-Download and install [`neovim`](https://github.com/neovim/neovim/wiki/Installing-Neovim).
+Download and install [`neovim`](https://github.com/neovim/neovimf/wiki/Installing-Neovim).
 
 The following commands have been tested with Powershell 5.1.
 
@@ -60,7 +60,8 @@ Download and run the Qt installer when asked which components to install select:
 
 For example:
 
-![Select Qt Components](pics/MinGW-Qt-Components.png)
+![Select Qt Components](https://raw.githubusercontent.com/equalsraf/neovim-qt/1e164a93ff402c39bc0e460cc4797fb23066c1dc/pics/MinGW-Qt-Components.png)
+
 
 After the successful installation of Qt open a terminal (for example `powershell`) and navigate to the `neovim-qt` source code. 
 
@@ -97,7 +98,7 @@ Next download Qt (for example the [community edition](https://www.qt.io/download
 
 For example:
 
-![Select Qt Components](pics/MSVC-Qt-Components.png)
+![Select Qt Components](https://raw.githubusercontent.com/equalsraf/neovim-qt/1e164a93ff402c39bc0e460cc4797fb23066c1dc/pics/MSVC-Qt-Components.png)
 
 Finally, get the `neovim-qt` source code either via [git](https://git-scm.com/downloads)
 
