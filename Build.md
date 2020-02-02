@@ -18,7 +18,7 @@ or download the zip file.
 Navigate to the `neovim-qt` source code directory and install the necessary dependencies (`Qt`, `cmake`, `compiler` and `neovim`).
 
     $ sudo apt install -y cmake build-essential qt5-qmake qt5-qmake-bin qtbase5-dev \
-        qtbase5-dev-tools qtchooser libqt5concurrent5 libqt5core5a libqt5dbus5 \
+        qtbase5-dev-tools libqt5svg5-dev qtchooser libqt5concurrent5 libqt5core5a libqt5dbus5 \
         libqt5gui5 libqt5network5 libqt5widgets5 libqt5xml5 neovim
     $ mkdir build
     $ cd build
