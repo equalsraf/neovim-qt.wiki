@@ -1,14 +1,16 @@
-The following paragraphs describe step by step how to build `neovim-qt`.
+Describes step by step how to build `neovim-qt`.
+
+If you run into issues, see the [Common Issues](#Common-Issues) section below.
 
 ## Ubuntu 18.04
 
-Get the `neovim-qt` source code either via git
+Get the `neovim-qt` source code either via Git:
 
     $ sudo apt install -y git`
     $ git clone https://github.com/equalsraf/neovim-qt.git
     $ cd neovim-qt
 
-or download the zip file.
+Or, download the zip file:
 
     $ sudo apt install -y wget unzip
     $ wget -c https://github.com/equalsraf/neovim-qt/archive/master.zip
@@ -25,22 +27,22 @@ Navigate to the `neovim-qt` source code directory and install the necessary depe
     $ cmake -DCMAKE_BUILD_TYPE=Release ..
     $ make
 
-If the build was successfull, you can start `neovim-qt`.
+If the build was successful, you can start `neovim-qt`.
 
     $ set NVIM_QT_RUNTIME_PATH=../src/gui/runtime ./bin/nvim-qt
 
 ## Windows 10 and MinGW
 
-Download and install [`neovim`](https://github.com/neovim/neovimf/wiki/Installing-Neovim).
+Download and install [Neovim](https://github.com/neovim/neovimf/wiki/Installing-Neovim).
 
 The following commands have been tested with Powershell 5.1.
 
-Get the `neovim-qt` source code either via [git](https://git-scm.com/downloads)
+Get the `neovim-qt` source code either via Git:
 
     > git clone https://github.com/equalsraf/neovim-qt.git
     > cd neovim-qt
 
-or download the zip file.
+Or, download the zip file:
 
     > Invoke-WebRequest -Uri https://github.com/equalsraf/neovim-qt/archive/master.zip -OutFile master.zip
     > Expand-Archive -Path master.zip .
@@ -75,7 +77,7 @@ After the successful installation of Qt open a terminal (for example `powershell
 
 (These instructions assume the default installation path _C:\Qt_ for Qt, MinGW Version 7.3 and that the `neovim` binary is in _C:\Program Files\Neovim\bin_.)
 
-If the build was successfull, you can start `neovim-qt`.
+If the build was successful, you can start `neovim-qt`.
 
     > set NVIM_QT_RUNTIME_PATH=..\src\gui\runtime
     > .\bin\nvim-qt
@@ -158,3 +160,17 @@ Navigate to the `neovim-qt` source code directory and install the necessary depe
 If the build was successful, you can start `neovim-qt`.
 
     $ set NVIM_QT_RUNTIME_PATH=../src/gui/runtime bin/nvim-qt.app/Contents/MacOS/nvim-qt
+
+## Common Issues
+
+### Msgpack fails to build implicit-fallthrough
+
+You may see error messages like:  
+`error: this statement may fall through [-Werror=implicit-fallthrough=]`
+
+This error occurs when you try to build an older version of `neovim-qt` with a recent compiler.
+
+You will need to link against the system `msgpack`:  
+`cmake -DCMAKE_BUILD_TYPE=Release -DUSE_SYSTEM_MSGPACK=1 ..`
+
+See [Issue 670](https://github.com/equalsraf/neovim-qt/issues/670)
