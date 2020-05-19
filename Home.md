@@ -85,3 +85,22 @@ or connect to a Neovim socket using `--server` e.g.
 NVIM_LISTEN_ADDRESS=nvim-socket nvim --headless &
 nvim-qt --server nvim-socket
 ```
+
+### Why Doesn't the mouse work?
+Neovim doesn't enable the mouse by default, see `:h mouse`.
+
+You can enable mouse support with `set mouse=a`.
+
+See [Issue 691](https://github.com/equalsraf/neovim-qt/issues/691) for more details.
+
+### Where is the Right Click Menu?
+A basic right-click copy-paste context menu is supported, but off-by-default. See `:h GuiShowContextMenu`.
+
+You can enable it in with the following map:
+```
+nnoremap <silent><RightMouse> :call GuiShowContextMenu()<CR>
+inoremap <silent><RightMouse> <Esc>:call GuiShowContextMenu()<CR>
+vnoremap <silent><RightMouse> :call GuiShowContextMenu()<CR>
+```
+
+See [Issue 336](https://github.com/equalsraf/neovim-qt/issues/336) for more details.
