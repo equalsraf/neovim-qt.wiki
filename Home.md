@@ -104,3 +104,16 @@ vnoremap <silent><RightMouse> :call GuiShowContextMenu()<CR>
 ```
 
 See [Issue 336](https://github.com/equalsraf/neovim-qt/issues/336) for more details.
+
+### How do I change the Window Title to show filenames?
+The `title` option must be set. See `:help title` for more options.
+
+```
+" Set buffer name as window title
+set title
+
+"Optional: set custom window title string
+let &titlestring="Neovim Qt Window Title"
+```
+
+See [Issue 294](https://github.com/equalsraf/neovim-qt/issues/294) for more details.
