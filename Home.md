@@ -100,7 +100,7 @@ You can enable it in with the following map:
 ```
 nnoremap <silent><RightMouse> :call GuiShowContextMenu()<CR>
 inoremap <silent><RightMouse> <Esc>:call GuiShowContextMenu()<CR>
-vnoremap <silent><RightMouse> :call GuiShowContextMenu()<CR>
+vnoremap <silent><RightMouse> :call GuiShowContextMenu()<CR>gv
 ```
 
 See [Issue 336](https://github.com/equalsraf/neovim-qt/issues/336) for more details.
