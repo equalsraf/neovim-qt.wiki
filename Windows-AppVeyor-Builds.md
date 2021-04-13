@@ -33,7 +33,7 @@ You can also download commits other than the latest one.
 ## Extracting and Installing
 Instructions for installation of the `neovim-qt.zip` folder.
 
-If your `%PATH% includes a copy of `nvim.exe` you can simply extract the folder to any location and run `nvim-qt.exe`.
+If your `%PATH%` includes a copy of `nvim.exe` you can simply extract the folder to any location and run `nvim-qt.exe`.
 
 Here is installation an example:
 1. Download the latest version of Neovim: [Nighly Release](https://github.com/neovim/neovim/releases/tag/nightly) or [Stable Release](https://github.com/neovim/neovim/releases/tag/stable).
