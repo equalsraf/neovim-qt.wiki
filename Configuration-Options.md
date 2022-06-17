@@ -153,9 +153,9 @@ Other
 ### GuiLoaded
 ### GuiMousehide
 ### GuiShowContextMenu
-### GuiTreeViewHide
-### GuiTreeViewShow
-### GuiTreeViewToggle
+### GuiTreeviewHide
+### GuiTreeviewShow
+### GuiTreeviewToggle
 ### GuiWindowFullScreen
 ### GuiWindowMaximized
 
