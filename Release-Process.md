@@ -1,0 +1,16 @@
+# Release Process
+
+For each new version the release process goes like this
+
+1. Update CMakelists.txt project version to the release you want and commit it into master
+2. tag the release in git as **staging** - this will trigger an [Appveyor build](./Windows-AppVeyor-Builds) which will publish windows builds in the Releases page
+3. test the released binaries available from the github releases page
+4. if no issues are found merge the changes to master, and now tag the intended release, e.g. **v0.2.16**
+5. the new release is available in releases page
+5. once the release is complete, update CMakelists.txt again to mark it with 9999 tweak version and commit it to master
+
+Other steps you may want to take post release:
+
+- update the release notes in the github releases page
+- update other pkg sources
+
