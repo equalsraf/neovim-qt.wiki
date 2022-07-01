@@ -8,6 +8,7 @@ For each new version the release process goes like this
 4. if no issues are found merge the changes to master, and now tag the intended release, e.g. **v0.2.16**
 5. the new release is available in releases page
 5. once the release is complete, update CMakelists.txt again to mark it with 9999 tweak version and commit it to master
+1. Remove the staging release from the github release page
 
 Other steps you may want to take post release:
 
