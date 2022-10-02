@@ -151,7 +151,7 @@ Alternatively, you can download a zip file:
 
 Navigate to the `neovim-qt` source code directory and install the necessary dependencies:
 
-    $ brew install neovim qt cmake
+    $ brew install neovim qt@5 cmake
     $ mkdir build
     $ cd build
     $ cmake -DCMAKE_BUILD_TYPE=Release ..
