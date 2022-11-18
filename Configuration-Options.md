@@ -1,9 +1,8 @@
 # Neovim Qt Configuration Options
-This page describes all of the configuration options supported by NeovimQt.  
+>This page describes all of the configuration options supported by NeovimQt.  
+>Scroll down to see the list of options available, along with images and examples.  
 
-Scroll down to see the list of options available, along with images and examples.  
-
-**Common Configuration Options:**  
+## Common Configuration Options:
  - **[guicursor](#guicursor)** - Modifies cursor visuals and color.  
  - **[guifontwide](#guifontwide)** - Provide a font for CJK and other wide characters.  
  - **[GuiFont](#GuiFont)** - Set the Neovim shell font.  
@@ -13,6 +12,17 @@ Scroll down to see the list of options available, along with images and examples
  - **[GuiScrollBar](#GuiScrollBar)** - Enable/Disable the GUI scrollbar.  
  - **[GuiTabline](#GuiTabline)** - Enable/Disable the GUI tab interface.  
  - **[GuiWindowOpacity](#GuiWindowOpacity)** - Set window transparency.  
+ - **[GuiAdaptiveStyleList](#GuiAdaptiveStyleList)** - 
+ - **[GuiDrop](#GuiDrop)** - 
+ - **[GuiForeground](#GuiForeground)** - 
+ - **[GuiLoaded](#GuiLoaded)** - 
+ - **[GuiMousehide](#GuiMousehide)** - 
+ - **[GuiShowContextMenu](#GuiShowContextMenu)** - 
+ - **[GuiTreeviewHide](#GuiTreeviewHide)** - 
+ - **[GuiTreeviewShow](#GuiTreeviewShow)** - 
+ - **[GuiTreeviewToggle](#GuiTreeviewToggle)** - 
+ - **[GuiWindowFullScreen](#GuiWindowFullScreen)** - 
+ - **[GuiWindowMaximized](#GuiWindowMaximized)** - 
 
 ## Generic Vim Options
 These options can be set anywhere, and do not require the Neovim Qt runtime. You can set these options from `init.vim`.
@@ -145,6 +155,10 @@ This feature can be disabled with `:GuiTabline 0`.
 Note, this feature renders **tabs**, and **not buffers**. The standard concept of an editor tab is similar to a Vim "buffer", and a Vim "tab" is more similar to a saved view.
 
 ### GuiWindowOpacity
+```vim
+" ../ginit.vim
+GuiWindowOpacity 0.9
+```
 
 Other
 ### GuiAdaptiveStyleList
@@ -158,6 +172,7 @@ Other
 ### GuiTreeviewToggle
 ### GuiWindowFullScreen
 ### GuiWindowMaximized
+
 
 ## Advanced Startup Configuration
 
