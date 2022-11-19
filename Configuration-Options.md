@@ -13,6 +13,7 @@
  - **[GuiTabline](#GuiTabline)** - Enable/Disable the GUI tab interface.  
  - **[GuiWindowOpacity](#GuiWindowOpacity)** - Set window transparency.  
  - **[GuiAdaptiveStyleList](#GuiAdaptiveStyleList)** - 
+ - **[GuiClipboard](#)** - Experimental support for clipboard provider. 
  - **[GuiDrop](#GuiDrop)** - 
  - **[GuiForeground](#GuiForeground)** - 
  - **[GuiLoaded](#GuiLoaded)** - 
@@ -161,6 +162,17 @@ GuiWindowOpacity 0.9
 ```
 
 Other
+### GuiClipboard
+> _**See also** [Neovim Provider#Clipboard](https://neovim.io/doc/user/provider.html#provider-clipboard)_ <br/>
+_**Warning** This feature is experimental. See related Issue: [#298.](https://github.com/equalsraf/neovim-qt/issues/298)._
+
+Usage:
+```vim
+" ginit.vim
+if exists(':GuiClipboard')
+  call GuiClipboard()
+endif
+```
 ### GuiAdaptiveStyleList
 ### GuiDrop
 ### GuiForeground
