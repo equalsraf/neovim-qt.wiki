@@ -13,7 +13,7 @@
  - **[GuiTabline](#GuiTabline)** - Enable/Disable the GUI tab interface.  
  - **[GuiWindowOpacity](#GuiWindowOpacity)** - Set window transparency.  
  - **[GuiAdaptiveStyleList](#GuiAdaptiveStyleList)** - 
- - **[GuiClipboard](#)** - Experimental support for clipboard provider. 
+ - **[GuiClipboard](#guiclipboard)** - Experimental support for clipboard provider. 
  - **[GuiDrop](#GuiDrop)** - 
  - **[GuiForeground](#GuiForeground)** - 
  - **[GuiLoaded](#GuiLoaded)** - 
