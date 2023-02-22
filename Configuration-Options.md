@@ -1,7 +1,20 @@
 # Neovim Qt Configuration Options
 >This page describes all of the configuration options supported by NeovimQt.  
 >Scroll down to see the list of options available, along with images and examples.  
-
+## [QSettings](https://doc.qt.io/qt-5/qsettings.html) config
+### Location
+* For linux/mac
+```
+~/.config/nvim-qt/nvim-qt.conf
+```
+* For Windows\
+Windows QSettings is in Windows registry
+```
+HKEY_CURRENT_USER\Software\nvim-qt\nvim-qt
+```
+### Possible options
+* ext_tabline
+* ext_popupmenu
 ## Common Configuration Options:
  - **[guicursor](#guicursor)** - Modifies cursor visuals and color.  
  - **[guifontwide](#guifontwide)** - Provide a font for CJK and other wide characters.  
