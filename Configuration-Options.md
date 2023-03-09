@@ -15,6 +15,7 @@ HKEY_CURRENT_USER\Software\nvim-qt\nvim-qt
 ### Possible options
 * ext_tabline
 * ext_popupmenu
+* ext_linegrid
 ## Common Configuration Options:
  - **[guicursor](#guicursor)** - Modifies cursor visuals and color.  
  - **[guifontwide](#guifontwide)** - Provide a font for CJK and other wide characters.  
