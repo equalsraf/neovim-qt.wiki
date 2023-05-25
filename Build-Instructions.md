@@ -115,7 +115,7 @@ After the successfull installation of Qt open a terminal (for example `powershel
     > $NVIM_PATH = "C:\Program Files\Neovim\bin"
     > $env:Path += "$CMAKE_PATH;$QT_PATH;$NVIM_PATH;"
     > cmake -DCMAKE_PREFIX_PATH="C:\Qt\5.12.6\msvc2017_64\lib\cmake" -G "Visual Studio 16 2019" -DCMAKE_BUILD_TYPE=Release ..
-    > cmake --build .
+    > cmake --config Release --build .
 
 (These instructions assume the default installation path _C:\Qt_ for Qt, and that the `neovim` binary is in _C:\Program Files\Neovim\bin_.)
 
