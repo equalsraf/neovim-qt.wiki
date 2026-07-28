@@ -6,7 +6,7 @@ For each new version the release process goes like this
 2. tag the release in git as **staging** - this will trigger a build and will publish windows builds in the Releases page
 3. test the released binaries available from the github releases page
 4. if no issues are found merge the changes to master, and now tag the intended release, e.g. **v0.2.16**
-5. the new release is available in releases page - adjust the release notes and press "Publish Release"
+5. once the new release is available in releases page with all the artifacts - adjust the release notes and press "Publish Release"
 5. once the release is complete, update CMakelists.txt again to mark it with 9999 tweak version and commit it to master
 1. Remove the staging release from the github release page
 
