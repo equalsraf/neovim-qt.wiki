@@ -1,4 +1,4 @@
-# Windows AppVeyor CI Builds
+# Windows Builds
 
 For Windows, you can download builds from artifacts from the builds or from the releases page.
 
