@@ -1,6 +1,6 @@
 # Windows Builds
 
-For Windows, you can download builds from artifacts from the builds or from the releases page.
+For Windows, you can download builds from artifacts from the [releases page](https://github.com/equalsraf/neovim-qt/releases).
 
 ## Release builds
 
@@ -10,7 +10,7 @@ For Windows, you can download builds from artifacts from the builds or from the 
 
 ## Nightly builds
 
-For development versions check the releases page https://github.com/equalsraf/neovim-qt/releases for releases named nightly-. There are generated periodically or tagged by maintainers.
+For development versions check the [releases page](https://github.com/equalsraf/neovim-qt/releases)  for releases named nightly-. There are generated periodically or tagged by maintainers.
 
 ## CI builds
 
