@@ -11,6 +11,7 @@ For each new version the release process goes like this
 1. press "Publish Release"
 1. once the release is complete, update CMakelists.txt again to mark it with 9999 tweak version and commit it to master
 1. Remove the staging release from the github release page
+1. If there is a milestone for the release, close it and close the related tickets
 
 Other steps you may want to take post release:
 
