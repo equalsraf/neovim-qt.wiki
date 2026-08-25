@@ -17,3 +17,6 @@ Other steps you may want to take post release:
 
 - update other pkg sources
 
+## Nightly Releases
+
+Nightly releases are periodically generated to make artifacts available. The [build workflow has a manual trigger](https://github.com/equalsraf/neovim-qt/actions/workflows/build-test.yml) maintainers can use to call it manually. Github immutable releases prevent the same commit/release to be done twice. 
